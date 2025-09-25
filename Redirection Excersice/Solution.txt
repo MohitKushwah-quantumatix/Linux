@@ -1,0 +1,54 @@
+Redirection  
+
+ 1 Brought files from windows dir to linux using cp command 
+cp /mnt/d/Training_Qntmtx/MyPresentations/LinuxPractice/LinuxExcercise/Wildlife/* ~/redirection_excercise/ 
+
+ 
+
+2 sorted and inserted the content of three files into one: 
+cat angela-survey.txt juan-survey.txt nico-survey.txt >> all-species.txt 
+ 
+3  sorted the new created file and got unque values, created a new file with uniqe values: 
+sort --unique  all-species.txt >> sorted-animals.txt 
+
+ 
+
+4 inserted currewnt date at the end of file: 
+date >> sorted-animals.txt 
+
+ 
+
+5 new entry appended 
+echo "Green-Anaconda" >> sorted-animals.txt 
+
+ 
+
+6 error msg appended 
+
+ughhh 2>>sorted-animals.txt 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

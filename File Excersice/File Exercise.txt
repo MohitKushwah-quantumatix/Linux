@@ -1,0 +1,67 @@
+File Exercise 
+
+1 printing content of file with line number: cat -n poem.txt 
+
+ 
+2  Scroll down one line → press j or ↓ 
+
+Scroll up one line → press k or ↑ 
+
+Scroll down one page → press Space or PageDown 
+
+Scroll up one page → press b or PageUp 
+
+ 
+3 to search for the word Dog using less in a file: less -a "dog" poem.txt 
+
+ case insensitive search: less -i poem.txt -> enter -> then type /dog 
+ 
+ 
+4 show line number with text : less -N poem.txt 
+
+ 
+5  show 50% of the lines: 
+      less -N poem.txt 
+
+   Inside less, type:   50% 
+   or to jump to specific  line num line numg: exa: 25g 
+
+ 
+6. to find the num of words in a file:  
+   wc -w poem.txt 
+ 
+
+7. print first 4 lines: 
+   head -4 poem.txt 
+
+   print out the last 8 lines of poem.txt  
+   tail -8 poem.txt 
+  
+   print out the lines in purchases.txt in reverse order (last line printed first)  
+   tac purchases.txt 
+
+ 
+
+   print out the lines in purchases.txt, sorted alphabetically. 
+   sort purchases.txt 
+
+   count the number of lines in purchases.txt 
+   wc -l purchases.txt 
+
+ 
+   print out the lines in purchases.txt, sorted by the price (the final column) in the dataset in REVERSE order (highest price to lowest price) 
+   
+   sort -nk 3 purchases.txt | tac  
+or 
+   sort -r -nk 3 purchases.txt 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

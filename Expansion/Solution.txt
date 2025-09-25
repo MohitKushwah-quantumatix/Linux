@@ -1,0 +1,64 @@
+Expansion Exercise 
+
+
+1. Create the following 60 files using a single command with the powers of expansion! 
+touch morning-day-{1..30} afternoon-day-{1..30} 
+
+
+ 2. For this next bit, you'll need to use the following command: date +"%m-%d-%y" This command will print out the current date using the format month-day-year, like 09-19-21. 
+ 
+
+ touch todos-$(date +%m-%d-%y).txt 
+
+
+3.List out all the files that end with the number 9  
+
+  ls *9.txt 
+ find . -name '*9'.txt 
+ 
+
+List out all the filenames where the second to last character is 1  
+     
+
+ ls *1?.txt 
+
+ find . -name '*1?'.txt 
+
+   
+ List out all the files that start with afternoon and then end with the number 7  
+
+ ls afternoon*7.txt 
+
+ 
+ Make a new folder called Mornings, and move all the files that start with morning inside of it.  
+
+ mkdir Mornings && mv ./morning*.txt ./Mornings 
+
+ 
+
+ Using a SINGLE command (with expansion), create the following folder structure. You will  
+
+ need to use the -p option with mkdir! 
+ 
+  
+ mkdir -p Year/{Winter,Spring,Summer,Fall}/{Yard,House} 
+
+ 
+
+Finally, in each of the Yard/ and House/ Directories create a todos.txt file and a done.txt  
+
+file. Do this with a single line, without changing directories! Use expansion! The resulting  
+
+
+
+ touch Year/{Winter,Spring,Summer,Fall}/{Yard,House}/{todos,done}.txt 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 

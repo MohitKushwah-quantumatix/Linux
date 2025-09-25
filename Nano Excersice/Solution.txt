@@ -1,0 +1,62 @@
+Nano Exercise 
+
+
+Part 1:  
+ 
+1 file open using nano: nano recipe.txt 
+ 
+
+2  to write into file: ctrl + o, to replace: ctrl+\,  
+     
+ 
+Part 2: 
+ 
+nano reciepe.txt -> ctrl + \ -> type the word to search for -> hit enter -> enter the new word to replace with -> enter -> A to replace with all words 
+-> enter -> ctrl+ o -> ctrl + x 
+ 
+Part 3: 
+to go to specific line: nano +153999  filename 
+ 
+bonus:  
+ 
+ctrl + r -> write file name -> enter ->  
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
